@@ -1,0 +1,21 @@
+id,criterion,actual,status
+ARCH-01,independent build,No application execution,NOT RUN
+ARCH-02,independent deployment,No application execution,NOT RUN
+ARCH-03,restart isolation,No application execution,NOT RUN
+ARCH-04,notifications outage,No application execution,NOT RUN
+ARCH-05,report outage,No application execution,NOT RUN
+ARCH-06,file scanner fail closed,No application execution,NOT RUN
+ARCH-07,auth fail closed,No application execution,NOT RUN
+ARCH-08,cross database denial,No application execution,NOT RUN
+ARCH-09,service identity denial,No application execution,NOT RUN
+ARCH-10,contract compatibility,No application execution,NOT RUN
+ARCH-11,add independent service,No application execution,NOT RUN
+ARCH-12,polyglot consumer,No application execution,NOT RUN
+ARCH-13,design system isolation,No application execution,NOT RUN
+ARCH-14,breaking change CI,No application execution,NOT RUN
+ARCH-15,rollback,No application execution,NOT RUN
+ARCH-16,restore and hashes,No application execution,NOT RUN
+ARCH-17,duplicate event,No application execution,NOT RUN
+ARCH-18,audit/approval despite notification failure,No application execution,NOT RUN
+ARCH-19,search authorization,No application execution,NOT RUN
+ARCH-20,full business E2E,No application execution,NOT RUN

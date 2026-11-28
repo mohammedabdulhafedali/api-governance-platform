@@ -1,0 +1,9 @@
+service,proposed_data_ownership,responsibility,invariant,status
+identity-access,"Users, Roles, UserRoles, Permissions, RolePermissions, UserPermissionOverrides, AuthSessions",الهوية والتفويض العام وإبطال الجلسة,تحقق الهوية والصلاحية عند العملية الحساسة؛ لا صلاحية حسب اسم الدور,PROPOSED
+master-data,"CompanySystems, InternalProviderSystems, ExternalProviderSystems, ConsumerCategories, ConsumerEntities",الأنظمة والجهات والتصنيفات,تحقق المرجع النشط عند الإنشاء؛ لا حذف مراجع مرتبطة بلا سياسة,PROPOSED
+api-governance,"ApiGroups, FileRequirementTemplates, FileRequirementRules, ApprovalRoutes, ApprovalRouteStages, ChangeTypes, ChangePolicies, ChangePolicyTypes, ApiDocuments, DocumentDevelopers, DocumentRolePermissions, DocumentUserPermissions, Integrations, IntegrationDevelopers, ApiVersions, DocumentRevisions, RevisionFileRequirements, RevisionFiles, ChangeRequests, ChangeRequestFiles, WorkflowRuns, WorkflowRunStages, WorkflowDecisions, ReleaseHistoryEvents",الوثائق والتكاملات والإصدارات والمراجعات والتغيير والاعتماد,المعاملات الحرجة داخل المجال؛ مصدر حقيقة الاعتماد,PROPOSED
+file-management,"FileTypes, FileTypeExtensions, FileObjects, WordDerivativeRecords",بايتات الملفات والحجر والفحص والبصمات والمشتقات,تعريف النوع الفيزيائي منفصل عن غرض الملف؛ CLEAN حقيقي,PROPOSED
+publishing,"Publications, PublicationFiles, ConsumerVersionUsage",النشر والجمهور واستخدام الإصدارات,لا نشر إلا اعتماد صالح وملفات مسموحة؛ تنزيل محكوم,PROPOSED
+notifications,Notifications,إشعارات وتسليم,معالجة حدث مكرر دون تكرار منطقي,PROPOSED
+audit,AuditEvents,أدلة العمليات الحساسة,سجل إلحاقي وصلاحيات مقيدة؛ لا إسقاط الأحداث عند التعطل,PROPOSED
+search-reporting,Read projections only (new),بحث وتقارير,تصفية وصلاحيات قبل النتائج والعدادات؛ لا مصدر حقيقة,PROPOSED

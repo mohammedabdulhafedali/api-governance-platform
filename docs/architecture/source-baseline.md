@@ -1,0 +1,13 @@
+# المصدر المثبت (قراءة انتقائية)
+- المستودع: mohammedabdulhafedali/api_por-1؛ public. لم تستخدم صلاحية الكتابة على المصدر.
+- الفرع الافتراضي develop؛ SHA `1f6fe244d4dba1bb37252716518241baba6552b9`.
+- README: React 19، TS/Vite، .NET 10، EF Core 10، PostgreSQL 18، IIS؛ إعلان 59/59 مهمة مكتملة تقنياً بانتظار UAT (ليس نتيجة تحقق مستقل).
+- backend/src/ApiGovernance.Host/Program.cs: Host واحد يسجل الوحدات العشر.
+- backend/src/Shared/ApiGovernance.Shared/Persistence/ApiGovernanceDbContext.cs: DbContext مشترك، مجموعة DbSet متعددة المجالات.
+- backend/src/Modules/{Workflow,VersionsFiles,PublishingPortal}/*.csproj: اعتماد مباشر على ApiGovernance.Shared؛ فصل الملفات وحده لن يحقق استقلال البيانات.
+- frontend/src/App.tsx: نقطة تركيب واجهة واحدة تستورد الصفحات والمكونات مباشرة.
+- tests/run-quality-gate.ps1: lint، typecheck، test، build للواجهة ثم dotnet build وtest. لم يتم تشغيله.
+- docs/baseline/01_PRD_v1.2.md و02_UX_UI_v1.2.md و03_AUTHZ_ADR.md: خط أساس وظيفي؛ فصل التعيين عن الصلاحية؛ وثيقة واحدة/تكامل واحد؛ رقم API يدوي؛ لا تعديل مباشر للمعتمد.
+- docs/API_GOVERNANCE_MASTER_BLUEPRINT/CURRENT_PROJECT_STATUS.md وIMPLEMENTATION_READINESS_REPORT.md: تقدير تاريخي ومخطط مستهدف غير معتمد، ليس بديلاً عن baseline.
+- docs/delivery/S14_closure_report.md وQ05_security_audit_report.md: تقارير تنفيذ لا أدلة اختبار مستقلة في هذه الجلسة.
+- حدود الفحص: لم تُستنسخ كل الملفات ولم تُراجع كل نقطة نهاية أو قيود العلاقات، ولم يُفحص سجل Git للأسرار.
